@@ -88,25 +88,17 @@
             margin-bottom: 35px;
         }
 
-        figure {
+        .chart-container {
             background-color: #202020;
             padding: 15px;
             margin: 35px auto;
-            text-align: center;
             border-radius: 4px;
         }
 
-        figure img {
+        .chart-container iframe {
             width: 100%;
-            max-width: 760px;
-            height: auto;
-            background-color: white;
-        }
-
-        figcaption {
-            color: #aaa;
-            font-size: 13px;
-            margin-top: 10px;
+            border: none;
+            display: block;
         }
 
         a {
@@ -189,10 +181,14 @@
 
             <p>As of December 2026, there are over 8,300 titles available on Netflix in the United States. With such a vast selection of media, you'd imagine there's a good amount of variety in what the platform has to offer. Of those titles, over 4,600 are labeled as Netflix Originals, making up a majority of the content available on the platform. This is a pretty significant change from Netflix's beginnings. The company started out in 1997 as a DVD-by-mail rental and sales service and only became an online streaming service in 2007.<sup>1</sup> It wasn't until 2012 that Netflix released its first original series, Lilyhammer, when its catalog was also reaching its peak size with roughly 11,000 titles. Since then, the balance between original and licensed content has continued to shift, with Netflix Originals taking up an increasingly large share of the platform's library.<sup>2</sup></p>
 
-            <figure>
-                <img src="images/netflix_original_releases.png" alt="Netflix Original releases by year chart">
-                <figcaption>Netflix Original releases by year. Original visualization from my paper.</figcaption>
-            </figure>
+            <div class="chart-container">
+                <iframe
+                    title="Netflix Original Releases"
+                    src="https://datawrapper.dwcdn.net/fmU5J/1/"
+                    height="500"
+                    loading="lazy">
+                </iframe>
+            </div>
 
         </section>
 
@@ -210,10 +206,14 @@
 
             <p>It's why we see the same style of shows constantly being replicated in these streaming service originals, with many following the “teen drama” template. These often spark a lot of conversation (which is ideal for marketing) and are therefore consumed much more. Of Netflix's catalog, about 31% of its non-international media is listed under the “Dramas” genre alone, followed by Comedies at 22% and Documentaries at just 11%.<sup>5</sup> The more opinions that a piece of media provokes, the more content people make about it on social media platforms like TikTok and instagram, and the more it gets boosted.</p>
 
-            <figure>
-                <img src="images/netflix_genres.png" alt="Netflix catalog genre breakdown chart">
-                <figcaption>Netflix catalog genre breakdown. Original visualization from my paper.</figcaption>
-            </figure>
+            <div class="chart-container">
+                <iframe
+                    title="Netflix Genre Breakdown"
+                    src="https://datawrapper.dwcdn.net/RMNaG/1/"
+                    height="500"
+                    loading="lazy">
+                </iframe>
+            </div>
 
             <p>On the surface, a catalog packed with over 2,300 dramas, 1,600 comedies, and more than 800 documentaries sounds like a dream for anyone who loves movies and TV. Yet what sits on Netflix’s servers is very different from what actually gets pushed to the front of the screen. Anyone who has opened the app on a Friday night knows how this plays out. Before you even touch the search bar, a full-screen trailer starts autoplaying at the top of your screen, followed by rows labeled “Trending Now,” “Top 10 TV Shows in the U.S. Today,” and “Because You Watched…”</p>
 
@@ -227,10 +227,14 @@
 
             <p>When we look at Netflix’s Top 10 Weekly dataset to see which titles actually have staying power on the platform, a clearer pattern emerges about what succeeds under Netflix’s model. The ten longest-ranking titles in Netflix’s Top 10 have each spent roughly 419 to 428 days on the charts, split evenly between licensed hits and Netflix Originals.</p>
 
-            <figure>
-                <img src="images/top10_titles.png" alt="Netflix Top 10 titles and days in the Top 10 chart">
-                <figcaption>Netflix titles with the most days in the Top 10. Original visualization from my paper.</figcaption>
-            </figure>
+            <div class="chart-container">
+                <iframe
+                    title="Netflix Top 10 Titles"
+                    src="https://datawrapper.dwcdn.net/cr2od/1/"
+                    height="500"
+                    loading="lazy">
+                </iframe>
+            </div>
 
             <p>What stands out is that half of the platform’s most enduring hits aren't even original productions, they are licensed comfort titles like Shrek (428 days) and Shrek 2 (427 days) that audiences already know by heart. Even though Netflix pushes their originals so heavily, people still gravitate towards tradition.</p>
 
