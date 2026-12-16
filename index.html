@@ -7,149 +7,161 @@
     <title>Background Noise | Shanyk Fernandez</title>
 
     <style>
-        body {
-            background-color: #141414;
-            color: #f5f5f1;
-            font-family: Arial, sans-serif;
-            line-height: 1.8;
-            margin: 0;
-        }
+    body {
+        background-color: #ffffff;
+        color: #222222;
+        font-family: Arial, sans-serif;
+        line-height: 1.8;
+        margin: 0;
+    }
 
-        header {
-            background-color: #080808;
-            text-align: center;
-            padding: 50px 20px;
-            border-bottom: 4px solid #e50914;
-        }
+    header {
+        background-color: #111111;
+        text-align: center;
+        padding: 50px 20px;
+        border-bottom: 5px solid #e50914;
+    }
 
+    header h1 {
+        color: #e50914;
+        font-size: 58px;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        margin: 10px 0;
+    }
+
+    header p {
+        color: #eeeeee;
+        margin: 5px;
+    }
+
+    nav {
+        background-color: #ffffff;
+        text-align: center;
+        padding: 17px;
+        border-bottom: 1px solid #dddddd;
+        position: sticky;
+        top: 0;
+    }
+
+    nav a {
+        color: #222222;
+        text-decoration: none;
+        margin: 0 12px;
+        font-size: 14px;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        color: #e50914;
+    }
+
+    main {
+        max-width: 850px;
+        margin: 35px auto;
+        padding: 0 25px;
+    }
+
+    h2 {
+        color: #111111;
+        font-size: 29px;
+        margin-top: 50px;
+        border-bottom: 3px solid #e50914;
+        padding-bottom: 8px;
+    }
+
+    p {
+        color: #333333;
+        font-size: 16px;
+        margin-bottom: 24px;
+    }
+
+    .byline {
+        text-align: center;
+        color: #777777;
+        font-size: 13px;
+        margin-bottom: 40px;
+    }
+
+    .article-title {
+        color: #111111;
+        text-align: center;
+        font-size: 30px;
+        border: none;
+        margin-bottom: 35px;
+    }
+
+    .chart-container {
+        background-color: #f5f5f5;
+        padding: 18px;
+        margin: 35px auto;
+        border-left: 4px solid #e50914;
+        border-radius: 3px;
+    }
+
+    .chart-container iframe {
+        width: 100%;
+        border: none;
+        display: block;
+    }
+
+    a {
+        color: #e50914;
+    }
+
+    footer {
+        background-color: #111111;
+        color: #eeeeee;
+        padding: 35px 20px;
+        margin-top: 60px;
+        border-top: 5px solid #e50914;
+    }
+
+    footer div {
+        max-width: 850px;
+        margin: auto;
+    }
+
+    footer h2 {
+        color: #ffffff;
+        border-bottom: 2px solid #e50914;
+    }
+
+    footer li {
+        margin-bottom: 12px;
+        color: #cccccc;
+        font-size: 14px;
+    }
+
+    footer p {
+        color: #999999;
+        font-size: 13px;
+        margin-top: 25px;
+    }
+
+    footer a {
+        color: #ff4b55;
+    }
+
+    @media (max-width: 600px) {
         header h1 {
-            color: #e50914;
-            font-size: 58px;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            margin: 10px 0;
-        }
-
-        header p {
-            color: #dddddd;
-            margin: 5px;
+            font-size: 40px;
         }
 
         nav {
-            background-color: #080808;
-            text-align: center;
-            padding: 15px;
-            border-bottom: 1px solid #333;
+            position: static;
         }
 
         nav a {
-            color: white;
-            text-decoration: none;
-            margin: 0 12px;
-            font-size: 14px;
-        }
-
-        nav a:hover {
-            color: #e50914;
+            display: inline-block;
+            margin: 6px;
         }
 
         main {
-            max-width: 850px;
-            margin: 35px auto;
-            padding: 0 25px;
+            padding: 0 18px;
         }
-
-        h2 {
-            color: white;
-            font-size: 29px;
-            margin-top: 50px;
-            border-bottom: 2px solid #e50914;
-            padding-bottom: 8px;
-        }
-
-        p {
-            color: #d2d2d2;
-            font-size: 16px;
-            margin-bottom: 24px;
-        }
-
-        .byline {
-            text-align: center;
-            color: #999;
-            font-size: 13px;
-            margin-bottom: 40px;
-        }
-
-        .article-title {
-            color: white;
-            text-align: center;
-            font-size: 30px;
-            border: none;
-            margin-bottom: 35px;
-        }
-
-        .chart-container {
-            background-color: #202020;
-            padding: 15px;
-            margin: 35px auto;
-            border-radius: 4px;
-        }
-
-        .chart-container iframe {
-            width: 100%;
-            border: none;
-            display: block;
-        }
-
-        a {
-            color: #e50914;
-        }
-
-        footer {
-            background-color: #080808;
-            color: #ddd;
-            padding: 35px 20px;
-            margin-top: 60px;
-            border-top: 4px solid #e50914;
-        }
-
-        footer div {
-            max-width: 850px;
-            margin: auto;
-        }
-
-        footer h2 {
-            color: #e50914;
-            border: none;
-        }
-
-        footer li {
-            margin-bottom: 12px;
-            color: #ccc;
-            font-size: 14px;
-        }
-
-        footer p {
-            color: #888;
-            font-size: 13px;
-            margin-top: 25px;
-        }
-
-        @media (max-width: 600px) {
-            header h1 {
-                font-size: 40px;
-            }
-
-            nav a {
-                display: inline-block;
-                margin: 6px;
-            }
-
-            main {
-                padding: 0 18px;
-            }
-        }
-    </style>
+    }
+</style>
 </head>
 
 <body>
