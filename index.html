@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -41,6 +42,7 @@
             border-bottom: 1px solid #dddddd;
             position: sticky;
             top: 0;
+            z-index: 10;
         }
 
         nav a {
@@ -87,7 +89,8 @@
             font-size: 19px;
         }
 
-        .chart-container {
+        .chart-container,
+        .video-container {
             background-color: #f5f5f5;
             padding: 18px;
             margin: 35px auto;
@@ -101,8 +104,20 @@
             display: block;
         }
 
-        a {
+        .video-container iframe {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            border: none;
+            display: block;
+        }
+
+        main a {
             color: #e50914;
+            text-decoration: none;
+        }
+
+        main a:hover {
+            text-decoration: underline;
         }
 
         footer {
@@ -137,6 +152,11 @@
 
         footer a {
             color: #ff4b55;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
         }
 
         @media (max-width: 600px) {
@@ -157,20 +177,6 @@
                 padding: 0 18px;
             }
         }
-        .video-container {
-    background-color: #f5f5f5;
-    padding: 18px;
-    margin: 35px auto;
-    border-left: 4px solid #e50914;
-    border-radius: 3px;
-}
-
-.video-container iframe {
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    border: none;
-    display: block;
-}
     </style>
 </head>
 
@@ -196,7 +202,6 @@
         <p class="byline">By Shanyk Fernandez · December 15, 2026</p>
 
         <section id="beginning">
-            
 
             <p class="intro">In the days of cable television, people for the most part just had what was on to watch. Yes, there were different channels to surf through, but their options were limited to the time of day and the channels they had access to. This resulted in mass-recognized shows and cultural phenomena such as <em>Friends</em> and <em>The Sopranos</em>.</p>
 
@@ -205,15 +210,16 @@
             <p>Every couple years there's a Netflix release that takes the world by storm. My first memory of this happening was with the release of <em>13 Reasons Why</em>. The show was released in 2017, when I was ten years old. While it approached complex topics including assault, suicide, and substance abuse, it was still the talk of my fifth-grade classroom. Even then, I knew that it was clearly a highly inappropriate show to watch at that age, but I didn't want to be left out of the conversation and watched anyways.</p>
 
             <p>This mob mentality approach to consuming media is exactly what streaming platforms desire, as it tends to produce higher profits. With this mentality, the goal shifts from “how can we produce the best quality content” to “how can we get the most people to watch,” and we start to notice some formulaic approaches to the content being produced.</p>
+
         </section>
 
 
         <section id="catalog">
             <h2>The Invasion</h2>
 
-            <p>As of December 2026, there are over 8,300 titles available on Netflix in the United States. With such a vast selection of media, you'd imagine there's a good amount of variety in what the platform has to offer. Of those titles, over 4,600 are labeled as Netflix Originals, making up a majority of the content available on the platform.</p>
+            <p>As of December 2026, there are over 8,300 titles available on Netflix in the United States. With such a vast selection of media, you'd imagine there's a good amount of variety in what the platform has to offer. Of those titles, over 4,600 are labeled as <a href="https://www.imdb.com/list/ls093971121/" target="_blank">Netflix Originals</a>, making up a majority of the content available on the platform.</p>
 
-            <p>This is a pretty significant change from Netflix's beginnings. The company started out in 1997 as a DVD-by-mail rental and sales service and only became an online streaming service in 2007. It wasn't until 2012 that Netflix released its first original series, <em>Lilyhammer</em>. Since then, the balance between original and licensed content has continued to shift, with Netflix Originals taking up an increasingly large share of the platform's library.</p>
+            <p>This is a pretty significant change from Netflix's beginnings. The company started out in <a href="https://www.netflix.com/tudum/articles/netflix-trivia-25th-anniversary" target="_blank">1997 as a DVD-by-mail rental and sales service</a> and only became an online streaming service in 2007. It wasn't until 2012 that Netflix released its first original series, <em>Lilyhammer</em>. Since then, the balance between original and licensed content has continued to shift, with Netflix Originals taking up an increasingly large share of the platform's library.</p>
 
             <div class="chart-container">
                 <iframe
@@ -230,7 +236,8 @@
 
             <p>Of course, producing original content comes with its own risks. Investing in a completely new show means putting money behind an idea that has no established audience or guarantee of success. This is partly why studios have increasingly leaned on established intellectual property, including books, video games, reboots, and spin-offs. Netflix has followed this trend with productions like <em>Fuller House</em> and <em>That '90s Show</em>, both of which stem from popular sitcoms that already had an established audience.</p>
 
-            <p>This reliance on familiar concepts is also reflected in the way many Netflix productions are presented. There's a certain idea you get in your head when you think of a “Netflix Original.” It's hard to pinpoint, but it's like they all have a shared look to them that feels overproduced and almost artificial. Aside from visuals, they all share a general feel which could be attributed to what media scholar Mareike Jenner describes as the “standardization of genre.”</p>
+            <p>This reliance on familiar concepts is also reflected in the way many Netflix productions are presented. There's a certain idea you get in your head when you think of a “Netflix Original.” It's hard to pinpoint, but it's like they all have a shared look to them that feels overproduced and almost artificial. Aside from visuals, they all share a general feel which could be attributed to what media scholar <a href="https://www.google.com/search?q=Mareike+Jenner+Transnationalising+Genre+Netflix+Teen+Drama" target="_blank">Mareike Jenner</a> describes as the “standardization of genre.”</p>
+
         </section>
 
 
@@ -251,13 +258,14 @@
             <p>On the surface, a catalog packed with over 2,300 dramas, 1,600 comedies, and more than 800 documentaries sounds like a dream for anyone who loves movies and TV. Yet what sits on Netflix’s servers is very different from what actually gets pushed to the front of the screen.</p>
 
             <p>Anyone who has opened the app on a Friday night knows how this plays out. Before you even touch the search bar, a full-screen trailer starts autoplaying at the top of your screen, followed by rows labeled “Trending Now,” “Top 10 TV Shows in the U.S. Today,” and “Because You Watched…” Even when you ignore the homepage and actively try to use the search bar, the platform still finds ways to redirect you back toward whatever it is trying to push that week.</p>
+
         </section>
 
 
         <section id="top10">
             <h2>Familiar Stories</h2>
 
-            <p>When we look at Netflix’s Top 10 Weekly dataset to see which titles actually have staying power on the platform, a clearer pattern emerges about what succeeds under Netflix’s model. The ten longest-ranking titles in Netflix’s Top 10 have each spent roughly 419 to 428 days on the charts, split evenly between licensed hits and Netflix Originals.</p>
+            <p>When we look at Netflix’s <a href="https://www.netflix.com/tudum/top10/" target="_blank">Top 10 Weekly dataset</a> to see which titles actually have staying power on the platform, a clearer pattern emerges about what succeeds under Netflix’s model. The ten longest-ranking titles in Netflix’s Top 10 have each spent roughly 419 to 428 days on the charts, split evenly between licensed hits and Netflix Originals.</p>
 
             <div class="chart-container">
                 <iframe
@@ -273,6 +281,7 @@
             <p>Right behind those licensed comfort movies are the Netflix Originals that stayed in the Top 10 for over 400 days: <em>Vikings: Valhalla</em>, <em>Worst Roommate Ever</em>, <em>Love Is Blind</em>, <em>Inventing Anna</em>, and <em>Pieces of Her</em>. Every single one of those titles fits neatly into the streaming formula.</p>
 
             <p>Noticeably absent from that list are slower, more demanding stories that tackle complex social or political themes. In a system built around passive binge-watching and instant hooks, content that asks the viewer to slow down and think rarely gets the same push.</p>
+
         </section>
 
 
@@ -281,21 +290,23 @@
 
             <p>That push toward effortless consumption has also had fundamental influence in how shows are written. Think about how people actually watch TV today compared to twenty years ago. When shows like <em>The Sopranos</em> or <em>Breaking Bad</em> aired, nobody was scrolling through a smartphone in their lap. Writers could trust the audience to catch a subtle look across a dinner table or piece together a quiet clue without having a character spell it out.</p>
 
-            <p>Today, Netflix knows that millions of its subscribers are watching with one eye on the TV and the other on their phone. In fact, screenwriters across Hollywood have spoken openly about receiving notes from streaming executives telling them to make scripts more “second-screen friendly,” meaning characters literally have to announce what they are doing and restate the plot out loud so viewers who were texting or scrolling don't get lost.</p>
+            <p>Today, Netflix knows that millions of its subscribers are watching with one eye on the TV and the other on their phone. In fact, <a href="https://www.theguardian.com/tv-and-radio/2025/jan/17/not-second-screen-enough-is-netflix-deliberately-dumbing-down-tv-so-people-can-watch-while-scrolling" target="_blank">screenwriters across Hollywood have spoken openly about receiving notes from streaming executives</a> telling them to make scripts more “second-screen friendly,” meaning characters literally have to announce what they are doing and restate the plot out loud so viewers who were texting or scrolling don't get lost.</p>
 
             <p>You can see this happening in real time in <em>Stranger Things</em>, one of Netflix’s biggest flagship hits. While the first season relied heavily on eerie silence and slow-building mystery, later seasons constantly pause the action so the characters can gather around a table, draw a diagram, or use everyday objects to explain their exact plan step-by-step.</p>
+
             <div class="video-container">
-    <iframe
-        src="https://www.youtube.com/embed/AnDZaIKIXtI"
-        title="Stranger Things Example"
-        allowfullscreen
-        loading="lazy">
-    </iframe>
-</div>
+                <iframe
+                    src="https://www.youtube.com/embed/AnDZaIKIXtI"
+                    title="Stranger Things Example"
+                    allowfullscreen
+                    loading="lazy">
+                </iframe>
+            </div>
 
             <p>Once you start noticing that habit, it is hard to unsee it across Netflix’s biggest releases. Characters regularly walk into a room and state exactly how they feel instead of showing it, dumbing down dialogue and making the general vibe of the show feel more elementary. Even the pacing of television has been reshaped around passive bingeing. Instead of writing distinct episodes with their own rhythm and payoff, creators are increasingly asked to stretch a single movie premise into an eight-episode “six-hour film,” packing artificial cliffhangers into the last two minutes just to stop you from closing the app before the next episode autoplays.</p>
 
             <p>That same obsession with immediate, low-effort engagement also explains why Netflix’s library feels so disconnected from film history and traditional theatrical releases. Classic movies were made for dark theaters where audiences had no choice but to pay attention. Because of that environment, filmmakers had the room to take their time and challenge conventional formulas or tackle messy political issues, often relying on slow pacing and visual subtext that don't translate well when viewers are scrolling on their phones at home.</p>
+
         </section>
 
 
@@ -305,6 +316,7 @@
             <p>The real concern with Netflix “dumbing down” media is the impact it has on the rest of the media production industry. Because smaller independent creators desire to be picked up by streaming services like Netflix, they may feel the pressure to follow their standard. What incentive will they have to create deep, thought-provoking content when they'll have better luck pitching a rom-com starring a TikTok influencer? It may seem light-hearted now, but the long-term effects are scary to think about.</p>
 
             <p>When audiences get used to effortless entertainment, their patience for anything slower or more demanding quietly disappears. Stories are supposed to push us outside our comfort zones, and if the entire industry bends toward frictionless viewing, we risk forgetting how to sit with art that actually asks something of us.</p>
+
         </section>
 
     </main>
@@ -315,21 +327,21 @@
             <h2>Sources</h2>
 
             <ol>
-                <li>Netflix, “Netflix Celebrates 25 Years,” <em>Netflix Tudum</em>. <a href="https://www.netflix.com/tudum/articles/netflix-trivia-25th-anniversary">Link</a></li>
+                <li>Netflix, “Netflix Celebrates 25 Years,” <em>Netflix Tudum</em>. <a href="https://www.netflix.com/tudum/articles/netflix-trivia-25th-anniversary" target="_blank">Read source</a></li>
 
-                <li>evgenkhersonets, “All Netflix Originals,” <em>IMDb</em>. <a href="https://www.imdb.com/list/ls093971121/">Link</a></li>
+                <li>evgenkhersonets, “All Netflix Originals,” <em>IMDb</em>. <a href="https://www.imdb.com/list/ls093971121/" target="_blank">Read source</a></li>
 
                 <li>Barry Schwartz, <em>The Paradox of Choice: Why More Is Less</em> (2004).</li>
 
                 <li>Mareike Jenner, “Transnationalising Genre: Netflix, Teen Drama and Textual Dimensions in Netflix Transnationalism,” in <em>Binge-Watching and Contemporary Television Research</em> (2021), 183–200.</li>
 
-                <li>Shivam Bansal, “Netflix Movies and TV Shows,” <em>Kaggle</em>. <a href="https://www.kaggle.com/datasets/shivamb/netflix-shows">Link</a></li>
+                <li>Shivam Bansal, “Netflix Movies and TV Shows,” <em>Kaggle</em>. <a href="https://www.kaggle.com/datasets/shivamb/netflix-shows" target="_blank">Read source</a></li>
 
-                <li>Alexis G. Madrigal, “How Netflix Reverse-Engineered Hollywood,” <em>The Atlantic</em>, January 2, 2014. <a href="https://www.theatlantic.com/technology/archive/2014/01/how-netflix-reverse-engineered-hollywood/282679/">Link</a></li>
+                <li>Alexis G. Madrigal, “How Netflix Reverse-Engineered Hollywood,” <em>The Atlantic</em>, January 2, 2014. <a href="https://www.theatlantic.com/technology/archive/2014/01/how-netflix-reverse-engineered-hollywood/282679/" target="_blank">Read source</a></li>
 
-                <li>Nick Statt, “Netflix Explains How It Uses Algorithms to Personalize Movie Thumbnails,” <em>The Verge</em>, October 18, 2018. <a href="https://www.theverge.com/2018/10/18/17994820/netflix-artwork-personalization-algorithm-thumbnails-stranger-things">Link</a></li>
+                <li>Nick Statt, “Netflix Explains How It Uses Algorithms to Personalize Movie Thumbnails,” <em>The Verge</em>, October 18, 2018. <a href="https://www.theverge.com/2018/10/18/17994820/netflix-artwork-personalization-algorithm-thumbnails-stranger-things" target="_blank">Read source</a></li>
 
-                <li>Ralph Jones, “‘Not second screen enough’: is Netflix deliberately dumbing down TV so people can watch while scrolling?” <em>The Guardian</em>, January 17, 2025. <a href="https://www.theguardian.com/tv-and-radio/2025/jan/17/not-second-screen-enough-is-netflix-deliberately-dumbing-down-tv-so-people-can-watch-while-scrolling">Link</a></li>
+                <li>Ralph Jones, “‘Not second screen enough’: is Netflix deliberately dumbing down TV so people can watch while scrolling?” <em>The Guardian</em>, January 17, 2025. <a href="https://www.theguardian.com/tv-and-radio/2025/jan/17/not-second-screen-enough-is-netflix-deliberately-dumbing-down-tv-so-people-can-watch-while-scrolling" target="_blank">Read source</a></li>
             </ol>
 
         </div>
